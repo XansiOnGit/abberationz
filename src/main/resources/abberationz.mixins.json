@@ -1,0 +1,18 @@
+{
+	"required": true,
+	"package": "net.xansidev.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"PlayerEntityMixin",
+		"ZombieNeutralMixin"
+	],
+	"client": [
+		"client.K0soHeartMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

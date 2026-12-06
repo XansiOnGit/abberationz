@@ -6,7 +6,7 @@ import net.minecraft.entity.player.PlayerEntity;
 
 public class AnimalCharmerHelper {
     private static final String TARGET_USERNAME = "PoeBeauPng";
-    public static final double RANGE = 15.0;
+    public static final double RANGE = 15.0; // the range that animals can see her.
 
     public static boolean isAnimalCharmer(PlayerEntity player) {
         return player.getGameProfile().getName().equalsIgnoreCase(TARGET_USERNAME);

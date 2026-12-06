@@ -20,6 +20,10 @@ public class Abberationz implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
+
+		// Register mod items. 
+		ModItems.init();
+
 		// block eating non raw food items in le hand
 		UseItemCallback.EVENT.register((player, world, hand) -> {
 			ItemStack stack = player.getStackInHand(hand);
@@ -33,7 +37,7 @@ public class Abberationz implements ModInitializer {
 			return TypedActionResult.pass(stack);
 		});
 
-		// block eating placed cake blocks, since ion think zombies eat cake. :oof:
+		// block eating placed cake blocks, since ion think zombies eat cake :oof:
 		UseBlockCallback.EVENT.register((player, world, hand, hitResult) -> {
 			if (RawEaterHelper.isRawEater(player)
 					&& world.getBlockState(hitResult.getBlockPos()).getBlock() instanceof CakeBlock) {

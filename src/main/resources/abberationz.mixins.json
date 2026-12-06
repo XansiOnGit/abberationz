@@ -9,7 +9,8 @@
 	],
 	"client": [
 		"client.K0soHeartMixin",
-		"client.DoubleJumpMixin"
+		"client.DoubleJumpMixin",
+		"client.FairyWingsLayerMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

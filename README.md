@@ -8,7 +8,6 @@ Quick reminder to myself, to never move utils out of expected area,
 and name files that function for specific characters to be named after them then function. eg; K0soHeartMixin.java
 Along with basic explinations inside the file.
 
-
 ## Setup
 
 For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
